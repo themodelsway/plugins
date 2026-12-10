@@ -9,7 +9,7 @@
         "source": "git-subdir",
         "url": "https://github.com/themodelsway/jobkit.git",
         "path": "plugins/jobkit",
-        "sha": "ea757f7fbc5740e47218c05253f5a57d85ef2a3a"
+        "sha": "0c9ecc2211d2223968bb2f2759ebf37337a3a733"
       },
       "description": "Interview preparation toolkit for Claude Code and Codex — mock interviews, personalized tutoring, readiness assessment, and resume tailoring."
     }
