@@ -56,3 +56,7 @@ Removing a plugin does not delete the data it saved. See the plugin's own README
 ## Notes for contributors
 
 Maintainer notes are in [AGENTS.md](AGENTS.md).
+
+## License
+
+This repository is licensed under the [Apache License 2.0](LICENSE). Each plugin has its own license in its own repository.
