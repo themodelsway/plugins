@@ -1,0 +1,17 @@
+{
+  "name": "themodelsway",
+  "interface": { "displayName": "themodelsway" },
+  "plugins": [
+    {
+      "name": "jobkit",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/themodelsway/jobkit.git",
+        "path": "./plugins/jobkit",
+        "sha": "ea757f7fbc5740e47218c05253f5a57d85ef2a3a"
+      },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Productivity"
+    }
+  ]
+}

@@ -1,0 +1,17 @@
+{
+  "name": "themodelsway",
+  "owner": { "name": "themodelsway" },
+  "description": "Plugins for Claude Code and Codex by themodelsway.",
+  "plugins": [
+    {
+      "name": "jobkit",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/themodelsway/jobkit.git",
+        "path": "plugins/jobkit",
+        "sha": "ea757f7fbc5740e47218c05253f5a57d85ef2a3a"
+      },
+      "description": "Interview preparation toolkit for Claude Code and Codex — mock interviews, personalized tutoring, readiness assessment, and resume tailoring."
+    }
+  ]
+}
