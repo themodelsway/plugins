@@ -12,6 +12,17 @@
       },
       "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
       "category": "Productivity"
+    },
+    {
+      "name": "dmem",
+      "source": {
+        "source": "git-subdir",
+        "url": "https://github.com/themodelsway/dmem.git",
+        "path": "./plugins/dmem",
+        "sha": "1c9efd203891c6fbe8cd675c10efc67a566b8f52"
+      },
+      "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
+      "category": "Productivity"
     }
   ]
 }

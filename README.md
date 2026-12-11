@@ -7,6 +7,7 @@ The marketplace for themodelsway's plugins, for Claude Code and Codex.
 | Plugin | What it does | Setup and use |
 |---|---|---|
 | `jobkit` | Interview preparation toolkit for Claude Code and Codex — mock interviews, personalized tutoring, readiness assessment, and resume tailoring. | [JobKit README](https://github.com/themodelsway/jobkit#readme) |
+| `dmem` | Decision memory for Claude Code and Codex — capture and recall decisions and their rationale across sessions and projects, with a browser-based UI to view, search, edit, and manage decision history. | [dmem README](https://github.com/themodelsway/dmem#readme) |
 
 Each plugin's own setup, permissions and data locations are in its README. This page covers only how to get plugins from this marketplace.
 
