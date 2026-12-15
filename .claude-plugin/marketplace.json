@@ -20,8 +20,8 @@
         "source": "git-subdir",
         "url": "https://github.com/themodelsway/dmem.git",
         "path": "plugins/dmem",
-        "ref": "v0.1.1",
-        "sha": "fd1e0d7d256ef7fe7a9dda54572fcc9575496365"
+        "ref": "v0.1.2",
+        "sha": "4ebdd705a8b72b2170ca8ecd45894fedaaf8f165"
       },
       "description": "Decision memory for Claude Code and Codex — capture and recall decisions and their rationale across sessions and projects, with a browser-based UI to view, search, edit, and manage decision history."
     }
