@@ -20,8 +20,8 @@
         "source": "git-subdir",
         "url": "https://github.com/themodelsway/dmem.git",
         "path": "./plugins/dmem",
-        "ref": "v0.1.2",
-        "sha": "4ebdd705a8b72b2170ca8ecd45894fedaaf8f165"
+        "ref": "v0.1.4",
+        "sha": "50d3f96b8bd6800b52e0fbae0fb8a4bdf97e4f22"
       },
       "policy": { "installation": "AVAILABLE", "authentication": "ON_INSTALL" },
       "category": "Productivity"
